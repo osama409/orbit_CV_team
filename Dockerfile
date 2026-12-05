@@ -24,6 +24,6 @@ COPY --from=frontend-builder /build/frontend/dist ./hub/frontend/dist
 # Ensure non-root UID 1000 (Hugging Face Spaces default) can write fallback SQLite/logs if needed
 RUN mkdir -p /app/hub/data && chmod -R 777 /app/hub/data
 
-EXPOSE 7860
+EXPOSE 7860 10000
 
-CMD ["uvicorn", "hub.backend.main:app", "--host", "0.0.0.0", "--port", "7860"]
+CMD ["sh", "-c", "uvicorn hub.backend.main:app --host 0.0.0.0 --port ${PORT:-7860}"]

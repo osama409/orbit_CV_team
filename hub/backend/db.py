@@ -22,6 +22,10 @@ DB_PATH = Path(os.environ.get("ORBIT_HUB_DB_PATH", str(DB_DIR / "orbit_hub.db"))
 
 def get_database_url() -> str:
     raw = os.environ.get("DATABASE_URL", "").strip()
+    if raw.lower().startswith("psql "):
+        raw = raw[5:].strip()
+    if (raw.startswith("'") and raw.endswith("'")) or (raw.startswith('"') and raw.endswith('"')):
+        raw = raw[1:-1].strip()
     if raw.startswith("postgres://"):
         raw = "postgresql://" + raw[len("postgres://") :]
     return raw
