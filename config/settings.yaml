@@ -1,0 +1,13 @@
+# Network and Operational Settings
+network:
+  # Default RTSP stream URL for Siyi A8 Mini on Ethernet
+  rtsp_url: "rtsp://192.168.144.25:8554/main.264"
+  mavlink_connection: "udp:127.0.0.1:14550" # Or serial:/dev/ttyAMA0:921600 on Pi 5
+
+mission:
+  min_flight_alt_m: 50.0
+  max_flight_alt_m: 100.0
+  survey_altitude_m: 60.0
+  target_flag_name: "egypt_flag"
+  drop_servo_channel: 9
+  drop_servo_pwm: 1900

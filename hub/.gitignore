@@ -1,0 +1,10 @@
+# Ignore local database, logs, local Firebase URL config, and heavy node_modules
+frontend/node_modules/
+data/*.db
+data/*.log
+data/firebase_config.json
+data/webview_storage/
+data/edge_app_profile/
+__pycache__/
+*.pyc
+hf_space_bundle/

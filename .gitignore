@@ -1,0 +1,36 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Archives & Local OS Files
+*.rar
+*.zip
+*.7z
+*.lnk
+Thumbs.db
+.DS_Store
+
+# ORBIT CV Command Hub (local runtime data, secrets, node_modules, deploy staging)
+hub/frontend/node_modules/
+hub/data/*.db
+hub/data/*.log
+hub/data/firebase_config.json
+hub/data/webview_storage/
+hub/data/edge_app_profile/
+hub/hf_space_bundle/
+
+# Heavy Datasets, Raw Media & Trained Weights (managed outside Git)
+October_Airport_Drone_Dataset/
+data/orbit_flags_dataset/
+data/raw_backgrounds/
+data/raw_flags/
+data/synthetic_dataset/
+data/dataset_verification_grid.jpg
+runs/
+*.pt
+*.onnx
+*.engine

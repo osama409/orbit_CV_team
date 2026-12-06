@@ -1,0 +1,17 @@
+# Siyi A8 Mini Gimbal Camera Calibration & Parameters
+camera:
+  name: "Siyi A8 Mini"
+  sensor_width_mm: 7.53
+  sensor_height_mm: 5.64
+  focal_length_mm: 4.5
+  image_width_px: 1920
+  image_height_px: 1080
+  horizontal_fov_deg: 79.0
+  vertical_fov_deg: 48.0
+  
+# Optical center (approximate or calibrated)
+intrinsics:
+  fx: 1146.5
+  fy: 1146.5
+  cx: 960.0
+  cy: 540.0
