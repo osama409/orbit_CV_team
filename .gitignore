@@ -14,8 +14,10 @@ venv/
 Thumbs.db
 .DS_Store
 
-# ORBIT CV Command Hub (local runtime data, secrets, node_modules, deploy staging)
+# ORBIT CV Command Hub & TEAM Web (local runtime data, secrets, node_modules, deploy staging)
 hub/frontend/node_modules/
+TEAM/node_modules/
+TEAM/dist/
 hub/data/*.db
 hub/data/*.log
 hub/data/firebase_config.json
